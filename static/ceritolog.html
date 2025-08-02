@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>CeritoLog</title>
+    <link rel="stylesheet" href="ceritolog.css" />
+    <script src="ceritolog.js" defer></script>
+  </head>
+
+  <body onload="renderPage();">
+    <noscript><h1>¡Habilitá JavaScript para jugar!</h1></noscript>
+
+    <form id="query_form">
+      <h1>CeritoLog</h1>
+      <label>Tamaño:</label>
+      <input type="text" id="size_txt" value="4" />
+      <br/>
+      <label>Jugador 1:</label>
+      <input type="radio" name="j1_radio" id="j1_h" value="h" checked />Humano
+      <input type="radio" name="j1_radio" id="j1_m" value="m" />Máquina -
+      <label>Nivel minimax:</label>
+      <input type="text" id="min1_txt" value="3" />
+      <br/>
+      <label>Jugador 2:</label>
+      <input type="radio" name="j2_radio" id="j2_h" value="h" checked />Humano
+      <input type="radio" name="j2_radio" id="j2_m" value="m" />Máquina -
+      <label>Nivel minimax:</label>
+      <input type="text" id="min2_txt" value="3" />
+      <br/>
+      <input type="button" id="new_game_btn" value="Juego nuevo" />
+    </form>
+
+    <div id="status_div" style="display: none;">
+      <label>Puntos Jugador 1:</label> <label id="p1_lbl">0</label><br/>
+      <label>Puntos Jugador 2:</label> <label id="p2_lbl">0</label><br/>
+      <label>Turno: Jugador</label> <label id="turno_lbl">1</label><br/>
+      <input type="button" id="suggestion_btn" value="Sugerir jugada" />
+      <label id="sugerencia_lbl"></label>
+    </div>
+
+    <div class="game">
+      <div id="game_div"></div>
+    </div>
+  </body>
+</html>

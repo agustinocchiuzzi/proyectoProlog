@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  background: #f0f4f8;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  padding: 20px;
+}
+
+form#query_form {
+  background: white;
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+form#query_form h1 {
+  font-size: 32px;
+  color: #4f46e5;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+form#query_form label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 600;
+}
+
+form#query_form input[type="text"],
+form#query_form input[type="button"] {
+  margin-top: 6px;
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 300px;
+}
+
+form#query_form input[type="button"] {
+  background: #14b8a6;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 20px;
+}
+
+form#query_form input[type="button"]:hover {
+  background: #0d9488;
+}
+
+#status_div {
+  background: #ffffff;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 700px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+#suggestion_btn {
+  margin-top: 10px;
+  padding: 10px 16px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#suggestion_btn:hover {
+  background: #4338ca;
+}
+
+/* --- Juego --- */
+.game {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+#game_div {
+  display: grid;
+  gap: 5px;
+  justify-content: center;
+}
+
+.box {
+  width: 50px;
+  height: 50px;
+  background-color: #f1f5f9;
+  border-radius: 6px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.top, .left {
+  position: absolute;
+  background: #cbd5e1;
+}
+
+.top {
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+}
+
+.left {
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+}
+
+.marked-line {
+  background-color: #4f46e5 !important;
+}
+
+.inside-cell {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .box {
+    width: 40px;
+    height: 40px;
+  }
+
+  #game_div {
+    gap: 3px;
+  }
+}
